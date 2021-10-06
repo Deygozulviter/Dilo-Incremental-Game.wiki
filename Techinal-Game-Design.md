@@ -1,9 +1,6 @@
 ## Technical Game Design
 
 
-## Content Version History
-
-
 ##1 Introduction
 Game incremental Game adalah sebuah game TapTap dimana player diharuskan untuk mengklik/Tap koin untuk mendapatkan score.
 
@@ -13,7 +10,11 @@ Target ytama dalam game ini untuk mendapatkan score sebanyak mungkin dan dapat m
 
         1.2 Project Scope
 Pada game ini akan di implementasikan fitur sebagai berikut :
-* TapTap pada layar
+• TapTap layar
+• Automatic Source Coin
+• Koin
+• Achievement
+
 
          2.1 Target System Requirement
 Platform/OS : Android 9.0 API Level 28 dengan minimum target Android 4.1 API Level 16
